@@ -1,6 +1,6 @@
 contacts=[
-    {"name":" " "Anna", "phone": "0701234567"},
-    {"name":" " "Erik", "phone": "0769498411"}
+    {"name": "Anna", "phone": "0701234567"},
+    {"name": "Erik", "phone": "0769498411"}
 ]
 def show_menu():
     print("\n--- Contact Register---")
@@ -10,19 +10,22 @@ def show_menu():
 def add_contact():
     name= input("Enter name:")
     phone= input("Enter phone number:")
+    if not phone.isdigit():
+        print("Phone number must contain only digits.")
+        return
     contact={
         "name":name,
         "phone": phone
     }
     contacts.append(contact)
-    print("Contacty added succesfully!")
+    print("Contact added succesfully!")
 def show_contacts():
     if not contacts:
         print(" No contacts saved.")
     else:
         print("\nSaved contacts:")
         for i, contact in enumerate(contacts, start=1):
-            print(f"{i}. Name{contact['name']}, phone: {contact['phone']}")
+            print(f"{i}. Name: {contact['name']}, phone: {contact['phone']}")
 def main():
     while True:
         show_menu()
