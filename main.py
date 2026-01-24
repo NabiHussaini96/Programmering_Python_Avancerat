@@ -8,11 +8,18 @@ def show_menu():
     print("2. View contact")
     print("3. Exit")
 def add_contact():
-    name= input("Enter name:")
-    phone= input("Enter phone number:")
-    if not phone.isdigit():
-        print("Phone number must contain only digits.")
-        return
+    while True:
+        name = input("Enter name")
+        if name.isalpha():
+            break
+        else:
+            print("Error: Name must contain only letters.")
+    while True:
+        phone = input("Enter Phon number:")
+        if phone.isdigit():
+            break
+        else:
+            print("Error: Phone number must contain only digits.")
     contact={
         "name":name,
         "phone": phone
