@@ -1,19 +1,37 @@
 # Programmering Python – Avancerat projekt
 
-## Projektidé
-Detta projekt är ett enkelt kontaktregister skrivet i Python.
-Användaren kan lägga till kontakter, visa sparade kontakter och avsluta programmet via en meny.
+## Projektidé och syfte
+Detta projekt är ett enkelt kontaktregister utvecklat i Python som körs i terminalen.
+Syftet med projektet är att träna på att planera, strukturera och implementera ett större
+program med hjälp av funktioner, datastrukturer, loopar och villkorssatser.
+
+Projektet är en del av kursen Programmering och genomförs som ett avancerat projekt
+(Aktivitet 10 – Design & planering och Aktivitet 11 – Implementation).
 
 ## Funktioner
-- Lägga till nya kontakter (namn och telefonnummer)
-- Visa alla sparade kontakter
-- Enkel menybaserad navigering
-- Programmet körs i terminalen
+Programmet erbjuder följande funktioner:
+- Lägga till nya kontakter genom att ange namn och telefonnummer
+- Visa alla sparade kontakter i en numrerad lista
+- Navigera i programmet via en meny
+- Avsluta programmet på ett kontrollerat sätt
+
+## Programstruktur
+Programmet är uppdelat i flera funktioner för att göra koden tydlig och lätt att underhålla:
+- `show_menu()` visar huvudmenyn
+- `add_contact()` hanterar inmatning och sparande av nya kontakter
+- `show_contacts()` visar alla sparade kontakter
+- `main()` styr programmets flöde med hjälp av en loop och användarens val
 
 ## Datastrukturer
 - Kontakter lagras i en lista
-- Varje kontakt är ett dictionary med nycklarna `name` och `phone`
+- Varje kontakt representeras av ett dictionary med nycklarna:
+- `name`
+- `phone`
+
+Denna struktur gör det enkelt att lägga till, visa och hantera kontakter.
 
 ## Hur man kör programmet
+Programmet körs i terminalen med följande kommando:
+
 ```bash
 python main.py
