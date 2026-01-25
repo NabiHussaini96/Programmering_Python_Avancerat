@@ -10,16 +10,20 @@ def show_menu():
 def add_contact():
     while True:
         name = input("Enter name")
-        if name.isalpha():
-            break
-        else:
+        if name == "":
+            print("Error: Name cannot be empty.")
+        elif not name.isalpha():
             print("Error: Name must contain only letters.")
+        else:
+            break
     while True:
         phone = input("Enter Phon number:")
-        if phone.isdigit():
-            break
-        else:
+        if not phone.isdigit():
             print("Error: Phone number must contain only digits.")
+        elif len(phone) !=10:
+            print("Error: Phone number must contain exactly 10 digits.")
+        else:
+            break
     contact={
         "name":name,
         "phone": phone
