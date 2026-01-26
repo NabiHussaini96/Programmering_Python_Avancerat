@@ -22,6 +22,17 @@ Programmet är uppdelat i flera funktioner för att göra koden tydlig och lätt
 - `show_contacts()` visar alla sparade kontakter
 - `main()` styr programmets flöde med hjälp av en loop och användarens val
 
+## Testning och förbättring
+Programmet har testats med både korrekt och felaktig inmatning.
+Validering har lagts till för att:
+- Förhindra tomma namn
+- Säkerställa att namn endast innehåller bokstäver
+- Säkerställa att telefonnummer endast innehåller siffror och exakt 10 tecken
+
+Detta förbättrar programmets stabilitet och användarvänlighet.
+Exempel på tester inkluderar inmatning av siffror i namn, bokstäver i telefonnummer samt tomma fält.
+Testningen gjorde det möjligt att tidigt upptäcka fel och förbättra programmets logik.
+
 ## Datastrukturer
 - Kontakter lagras i en lista
 - Varje kontakt representeras av ett dictionary med nycklarna:
